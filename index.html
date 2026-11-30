@@ -294,6 +294,26 @@
         <h2 id="h-projects">Selected projects</h2>
 
         <article class="proj">
+          <img class="diagram" src="assets/images/projects/distribution-network.webp" width="480" height="320" loading="lazy" alt="Architecture diagram of the two-level distribution centre network optimizer">
+          <div>
+            <h3>Distribution Centre Network Design: how many centres, and where</h3>
+            <p class="tags">Python, SciPy/HiGHS &middot; Bayesian optimization, vehicle routing &middot; IE437 course project</p>
+            <p>A two-level optimizer for a fictional chain of 9,718 stores on real Korean road distances, based on a real (anonymized) business request. It chooses distribution centre sites with Gaussian-process Bayesian optimization and local search, pricing each candidate network through store assignment (LP), fleet sizing and daily routing under Bayesian demand. It cuts the 12 centres to 10 and saves about 8% in monthly cost, with every delivery before a tight daily schedule deadline.</p>
+            <a class="lnk" href="https://github.com/Wellbek/Distribution-Centre-Network" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="proj">
+          <img class="diagram" src="assets/images/projects/theater-optimization.webp" width="480" height="320" loading="lazy" alt="Architecture diagram of the demand model and weekly showtime linear program">
+          <div>
+            <h3>Theater Optimization: weekly showtime planning</h3>
+            <p class="tags">JavaScript &middot; Bayesian demand estimation, linear programming &middot; IE437 course project</p>
+            <p>A generalized offline tool, based on a real (anonymized) business request, that drafts weekly cinema schedules: which film plays in which hall, and when, to optimize turnover. It estimates demand from purchase records with a Bayesian model, then solves a linear program with an optimality check. On randomized invented data, it shows 14.2% more expected tickets than a greedy baseline.</p>
+            <a class="lnk" href="https://github.com/Wellbek/Movie-Demand-And-Theater-Optimization" target="_blank" rel="noopener noreferrer">Code</a>
+          </div>
+        </article>
+
+        <article class="proj">
           <img src="assets/images/projects/thinkslides.webp" width="480" height="320" loading="lazy" alt="ThinkSlides multi-agent presentation generator">
           <div>
             <h3>ThinkSlides: multi-agent presentation generation</h3>
